@@ -1,0 +1,118 @@
+/* ===================================================
+   RESPONSIVE LAPTOP IMAGE POSITIONING
+   Add these rules to your styles.css
+   =================================================== */
+
+/* Desktop - Full overlap effect */
+.product-device img {
+    margin-top: -150px;
+}
+
+/* Large Desktop (1200px - 1400px) */
+@media (max-width: 1400px) {
+    .product-device img {
+        margin-top: -130px;
+        max-width: 1000px;
+    }
+}
+
+/* Tablet Large (992px - 1199px) */
+@media (max-width: 1199px) {
+    .product-device img {
+        margin-top: -110px;
+        max-width: 800px;
+    }
+}
+
+/* Tablet (768px - 991px) */
+@media (max-width: 991px) {
+    .product-device img {
+        margin-top: -90px;
+        max-width: 600px;
+    }
+}
+
+/* ===================================================
+   MOBILE LAPTOP POSITIONING FIX
+   Replace ONLY the mobile media queries (767px and below)
+   =================================================== */
+
+/* Mobile Large (576px - 767px) */
+@media (max-width: 767px) {
+    .hero-section {
+        min-height: 70vh; /* Taller hero section */
+        padding-bottom: 80px; /* More space for button */
+    }
+    
+    .product-device img {
+        max-width: 500px;
+        margin-top: -80px; /* Less overlap - laptop stays below button */
+    }
+    
+    .products-section {
+        padding-top: 0 !important;
+    }
+}
+
+/* Mobile (up to 575px) */
+@media (max-width: 575px) {
+    .hero-section {
+        min-height: 65vh;
+        padding-bottom: 60px; /* More bottom padding for button space */
+    }
+    
+    .product-device img {
+        max-width: 420px;
+        margin-top: -60px; /* Less negative margin */
+    }
+    
+    .products-section {
+        padding-top: 0 !important;
+    }
+}
+
+/* Mobile Small (up to 400px) */
+@media (max-width: 400px) {
+    .hero-section {
+        min-height: 60vh;
+        padding-bottom: 60px; /* Even more space */
+    }
+    
+    .product-device img {
+        max-width: 380px;
+        margin-top: -50px; /* Minimal overlap */
+    }
+    
+    .products-section {
+        padding-top: 0 !important;
+    }
+}
+
+/* ===================================================
+   ALTERNATIVE: Percentage-based positioning
+   (More fluid across all screen sizes)
+   =================================================== */
+
+/* Uncomment this section if you prefer percentage-based positioning
+.product-device {
+    margin-top: -10%;
+}
+
+@media (max-width: 991px) {
+    .product-device {
+        margin-top: -8%;
+    }
+}
+
+@media (max-width: 767px) {
+    .product-device {
+        margin-top: -6%;
+    }
+}
+
+@media (max-width: 575px) {
+    .product-device {
+        margin-top: -4%;
+    }
+}
+*/
